@@ -2,9 +2,6 @@
 void printBar(char symbol, int length) {
 for(int i = 0; i < length; i++) {
 printf("%c", symbol);
-
-// if (i == length) {
-// printf("\n");
 }
 }
 
@@ -30,12 +27,12 @@ if (liczbaU > 0){
 for (int i = 1; i <= liczbaU; i++) {
 power = 0;
 while (power <=0) {
-printf("Podaj moc urzadzenia %d\n", i);
+printf("Podaj moc urzadzenia(W) %d\n", i);
 scanf("%lf", &power);
 }
 hours = 0;
 while (hours > 24 || hours < 1 ) {
-printf("Podaj czas pracy urzadznia %d\n", i);
+printf("Podaj czas pracy urzadznia(h) %d\n", i);
 scanf("%d", &hours);
 }
 
@@ -58,7 +55,7 @@ price = 1;
 price = 0.8;
 }
 
-printf("Zuzycie dzienne wynosi %.2f kWh\n", suma);
+printf("Zuzycie dzienne wynosi lacznie %.2f kWh\n", suma);
 printf("Cena: %.2f zl/kWh\n", price);
 double kosztM = calculateMonthlyCost(suma, price);
 printf("Koszt miesieczny wynosi %.2lf zl\n", kosztM);
