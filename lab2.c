@@ -34,14 +34,14 @@ printf("Podaj moc urzadzenia %d\n", i);
 scanf("%lf", &power);
 }
 hours = 0;
-while (hours > 24 || hours <= 0 ) {
+while (hours > 24 || hours < 1 ) {
 printf("Podaj czas pracy urzadznia %d\n", i);
 scanf("%d", &hours);
 }
 
 dailyEnergy = calculateEnergy(power, hours);
 length = hours;
-printf("Dzienne zuzycie urzadzenia %d jest rowne %.2f kWh %s", i, dailyEnergy);
+printf("Dzienne zuzycie urzadzenia %d jest rowne %.2f kWh ", i, dailyEnergy);
 printBar(symbol, length);
 printf("\n");
 
